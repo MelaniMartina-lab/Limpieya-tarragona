@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Limpieza Tarragona</title>
+  <style>
+    body { font-family: Arial; margin: 0; background: #f5f5f5; }
+    header { background: #2c7be5; color: white; padding: 20px; text-align: center; }
+    section { padding: 20px; }
+    .box { background: white; padding: 20px; margin: 10px 0; border-radius: 10px; }
+    .btn {
+      display: inline-block;
+      padding: 10px 15px;
+      background: #25D366;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      margin: 5px 0;
+    }
+    footer { text-align: center; padding: 15px; background: #222; color: white; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Limpieza Tarragona</h1>
+  <p>Servicio profesional de limpieza de pisos y Airbnb</p>
+</header>
+
+<section>
+  <div class="box">
+    <h2>Servicios</h2>
+    <ul>
+      <li>Limpieza de pisos turísticos (Airbnb)</li>
+      <li>Limpieza de casas</li>
+      <li>Limpieza de oficinas</li>
+    </ul>
+  </div>
+
+  <div class="box">
+    <h2>Precios</h2>
+    <p>Desde 40€ por limpieza</p>
+  </div>
+
+  <div class="box">
+    <h2>Contacto</h2>
+    <p>Teléfono 1: 643 674 837</p>
+    <a class="btn" href="https://wa.me/34643674837" target="_blank">
+      WhatsApp 1
+    </a>
+
+    <p>Teléfono 2: 641 848 827</p>
+    <a class="btn" href="https://wa.me/34641848827" target="_blank">
+      WhatsApp 2
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>©️ 2026 Limpieza Tarragona</p>
+</footer>
+
+</body>
+</html>
